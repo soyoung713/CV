@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Soyoung Jeon – Resume</title>
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700&family=Muli:ital,wght@0,400;0,800;1,400;1,800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      :root { --primary: #989CD9; }
+
+      html { scroll-behavior: smooth; }
+
+      body {
+        font-family: 'Muli', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        padding-top: 54px;
+        color: #343a40;
+      }
+
+      @media (min-width: 992px) {
+        body { padding-top: 0; padding-left: 17rem; }
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #343a40;
+      }
+
+      .subheading {
+        font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        text-transform: uppercase;
+        font-weight: 500;
+        font-size: 1.25rem;
+        color: var(--primary);
+      }
+
+      .text-primary { color: var(--primary) !important; }
+
+      /* ── Side Navigation ── */
+      #sideNav {
+        background-color: var(--primary);
+        text-align: center;
+        position: fixed;
+        top: 0;
+        left: 0;
+      }
+
+      #sideNav .navbar-brand {
+        display: flex;
+        margin: auto auto 0;
+        padding: 0.5rem;
+      }
+
+      #sideNav .navbar-brand .img-profile {
+        width: 10rem;
+        height: 10rem;
+        border: 0.5rem solid rgba(255, 255, 255, 0.25);
+        object-fit: cover;
+        border-radius: 50%;
+      }
+
+      #sideNav .navbar-collapse {
+        display: flex;
+        align-items: flex-start;
+        flex-grow: 0;
+        width: 100%;
+        margin-bottom: auto;
+      }
+
+      #sideNav .navbar-collapse .navbar-nav {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      #sideNav .navbar-collapse .navbar-nav .nav-item .nav-link {
+        display: block;
+        color: rgba(255, 255, 255, 0.75);
+        padding: 0.75rem 1rem 0.75rem 1.75rem;
+        font-size: 0.95rem;
+        letter-spacing: 0.05em;
+      }
+
+      #sideNav .navbar-collapse .navbar-nav .nav-item .nav-link:hover {
+        color: #fff;
+      }
+
+      @media (min-width: 992px) {
+        #sideNav {
+          text-align: left;
+          position: fixed;
+          top: 0;
+          left: 0;
+          display: flex;
+          flex-direction: column;
+          width: 17rem;
+          height: 100vh;
+        }
+      }
+
+      /* ── Sections ── */
+      .resume-section {
+        border-bottom: 1px solid #dee2e6;
+        padding: 5rem 0;
+      }
+
+      .resume-section .resume-section-content {
+        width: 100%;
+        max-width: 75rem;
+        padding-left: 3rem;
+        padding-right: 3rem;
+      }
+
+      /* ── Social Icons ── */
+      .social-icons a.social-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 3.5rem;
+        width: 3.5rem;
+        background-color: #495057;
+        color: #fff;
+        border-radius: 100%;
+        font-size: 1.5rem;
+        margin-right: 1.25rem;
+        text-decoration: none;
+        transition: background-color 0.2s;
+      }
+
+      .social-icons a.social-icon:hover { background-color: var(--primary); }
+
+      /* ── Skills check list ── */
+      .fa-ul .fa-li { color: var(--primary); }
+
+      /* ── Experience / Education entry ── */
+      .entry-date {
+        white-space: nowrap;
+        color: var(--primary);
+        font-size: 0.92rem;
+        padding-top: 0.2rem;
+      }
+
+      .entry-location {
+        font-size: 0.88rem;
+        color: #6c757d;
+        margin-bottom: 0.6rem;
+      }
+
+      .entry-location i { margin-right: 0.3rem; }
+
+      ul.entry-list {
+        padding-left: 1.2rem;
+        margin-bottom: 0;
+      }
+
+      ul.entry-list li { margin-bottom: 0.35rem; }
+
+      /* ── Skills pills ── */
+      .skill-pill {
+        display: inline-block;
+        background-color: #f0f0f8;
+        color: #343a40;
+        border: 1px solid #c8c9e8;
+        border-radius: 20px;
+        padding: 0.3rem 0.85rem;
+        font-size: 0.88rem;
+        margin: 0.25rem 0.2rem;
+      }
+    </style>
+  </head>
+  <body id="page-top">
+
+    <!-- ── Side Navigation ── -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+      <a class="navbar-brand js-scroll-trigger" href="#page-top">
+        <span class="d-block d-lg-none">Soyoung Jeon</span>
+        <span class="d-none d-lg-block">
+          <img class="img-fluid img-profile rounded-circle mx-auto mb-2"
+               src="profile.jpg" alt="Soyoung Jeon" />
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+              aria-controls="navbarResponsive" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#extracurricular">Extracurricular</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ── Page Content ── -->
+    <div class="container-fluid p-0">
+
+      <!-- About -->
+      <section class="resume-section" id="about">
+        <div class="resume-section-content">
+          <h1 class="mb-0">
+            Soyoung <span class="text-primary">Jeon</span>
+          </h1>
+          <div class="subheading mb-4">
+            <a href="mailto:soyoung.jeon@mail.polimi.it">soyoung.jeon@mail.polimi.it</a>
+            &nbsp;·&nbsp; +39 344 698 5153
+          </div>
+          <p class="lead mb-5">
+            Strategic analyst with experience in market research, innovation project support,
+            and cross-functional execution. Skilled at translating data-driven insights into
+            structured recommendations across global markets.
+          </p>
+          <div class="social-icons">
+            <a class="social-icon" href="https://www.linkedin.com/in/soyoung713/?locale=en-US" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a class="social-icon" href="https://soyoungjeon713.framer.website/" target="_blank" rel="noopener" aria-label="Portfolio"><i class="fas fa-globe"></i></a>
+          </div>
+        </div>
+      </section>
+      <hr class="m-0" />
+
+      <!-- Experience -->
+      <section class="resume-section" id="experience">
+        <div class="resume-section-content">
+          <h2 class="mb-5">Experience</h2>
+
+          <!-- Samsung C&T -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Business Support</h3>
+              <div class="subheading mb-1">Samsung C&amp;T</div>
+              <div class="entry-location">
+                <i class="fas fa-map-marker-alt"></i>Milan, Italy
+                &nbsp;·&nbsp; Contract Role during MSc
+              </div>
+              <ul class="entry-list">
+                <li>Built multi-criteria evaluation model for 30+ European brands; synthesized EMEA market data (+11% growth) to support executive decision-making.</li>
+                <li>Attended European trade fairs and conducted on-site research to identify new opportunities; documented field insights into structured market analysis reports.</li>
+              </ul>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Nov 2025 – Jan 2026</span>
+            </div>
+          </div>
+
+          <!-- Kearney -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Digital Strategy Intern</h3>
+              <div class="subheading mb-1">Kearney</div>
+              <div class="entry-location">
+                <i class="fas fa-map-marker-alt"></i>Seoul, Korea
+              </div>
+              <ul class="entry-list">
+                <li>Conducted competitive analysis on global D2C platforms to define strategic project initiatives and stage-gate evaluation criteria for new platform launch.</li>
+                <li>Supported new brand launch planning; developed KPI-based ROI modeling and Business Plan to enable data-driven decision-making.</li>
+              </ul>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">May 2024 – Jul 2024</span>
+            </div>
+          </div>
+
+          <!-- Naver Cloud -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Product Management Intern</h3>
+              <div class="subheading mb-1">Naver Cloud</div>
+              <div class="entry-location">
+                <i class="fas fa-map-marker-alt"></i>Pangyo, Korea
+              </div>
+              <ul class="entry-list">
+                <li>Conducted biometric authentication market research for Passkey service; developed mid-to-long term strategy report and synthesized findings into actionable strategic initiatives.</li>
+                <li>Contributed to LLM product planning; conducted 14-company competitive analysis and in-depth user interviews, synthesizing insights into structured requirements and portfolio documentation.</li>
+              </ul>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Sep 2023 – Mar 2024</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <hr class="m-0" />
+
+      <!-- Education -->
+      <section class="resume-section" id="education">
+        <div class="resume-section-content">
+          <h2 class="mb-5">Education</h2>
+
+          <!-- Politecnico di Milano -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Politecnico di Milano</h3>
+              <div class="subheading mb-1">MSc Product-Service System Design</div>
+              <div class="entry-location">
+                <i class="fas fa-map-marker-alt"></i>Milan, Italy
+              </div>
+              <p class="mb-1"><strong>Focus:</strong> Business Strategy &amp; Innovation, Digital Transformation, System Thinking</p>
+              <p class="mb-1"><strong>Main Courses:</strong> Business Innovation, Digital Business, Data and Service Design, Service Design and Innovation, Digital Technology</p>
+              <p class="mb-0"><strong>Thesis:</strong> Strategic framework for urban mobility system, resolving infrastructure fragmentation</p>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Sep 2024 – Jul 2026 (expected)</span>
+            </div>
+          </div>
+
+          <!-- Sogang University -->
+          <div class="d-flex flex-column flex-md-row justify-content-between">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Sogang University</h3>
+              <div class="subheading mb-1">BSc Art &amp; Technology</div>
+              <div class="entry-location">
+                <i class="fas fa-map-marker-alt"></i>Seoul, Korea
+              </div>
+              <p class="mb-1"><strong>Focus:</strong> User Experience (UX) Design, Human-Computer Interaction (HCI)</p>
+              <p class="mb-0">incl. Exchange at Northern Arizona University, United States</p>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Mar 2018 – Aug 2023</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <hr class="m-0" />
+
+      <!-- Extracurricular -->
+      <section class="resume-section" id="extracurricular">
+        <div class="resume-section-content">
+          <h2 class="mb-5">Extracurricular</h2>
+
+          <!-- Ambassador Program -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Ambassador Program in Smart Infrastructures</h3>
+              <p class="mt-1 mb-0">Interdisciplinary program in smart technology and digital innovation</p>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Feb 2025 – Present</span>
+            </div>
+          </div>
+
+          <!-- Italian Red Cross -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">AI-Driven Data Observatory</h3>
+              <div class="subheading mb-1">Italian Red Cross</div>
+              <p class="mb-0">Data collection ecosystem to improve service delivery scalability and operational efficiency</p>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Oct 2025 – Jan 2026</span>
+            </div>
+          </div>
+
+          <!-- Samsung Innovation School -->
+          <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div class="flex-grow-1">
+              <h3 class="mb-0">Samsung Innovation School</h3>
+              <div class="subheading mb-1">Samsung Electronics – Milan</div>
+              <p class="mb-0">AR-driven running service system with cross-device interoperability protocols</p>
+            </div>
+            <div class="flex-shrink-0 ms-md-4">
+              <span class="entry-date">Apr 2025 – May 2025</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <hr class="m-0" />
+
+      <!-- Skills -->
+      <section class="resume-section" id="skills">
+        <div class="resume-section-content">
+          <h2 class="mb-5">Skills</h2>
+
+          <div class="subheading mb-2">Tools</div>
+          <div class="mb-4">
+            <span class="skill-pill">MS Office (Excel, PPT)</span>
+            <span class="skill-pill">Gen-AI Tooling (Claude Code/Design, Gemini)</span>
+            <span class="skill-pill">SQL/Python (Data Analysis)</span>
+          </div>
+
+          <div class="subheading mb-3">Languages</div>
+          <ul class="fa-ul mb-0">
+            <li class="mb-2">
+              <span class="fa-li"><i class="fas fa-check"></i></span>
+              Korean — Native
+            </li>
+            <li class="mb-2">
+              <span class="fa-li"><i class="fas fa-check"></i></span>
+              English — Full Professional
+            </li>
+            <li>
+              <span class="fa-li"><i class="fas fa-check"></i></span>
+              Italian — Elementary
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.querySelectorAll('.js-scroll-trigger').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+          const menu = document.querySelector('#navbarResponsive');
+          if (menu && menu.classList.contains('show')) {
+            menu.classList.remove('show');
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
